@@ -1,70 +1,34 @@
-<div align="center">
+<h1 align="center">Hi 👋, I'm Dimss (sevend7two-corp)</h1>
+<h3 align="center">Building the future — currently crafting A.T.L.A.S & KERYX</h3>
 
-# ⚡ SEVEND7TWO ⚡
-
-### `Developer` · `Problem Solver` · `Technology Enthusiast`
-
-<img src="./rimuru.gif" alt="Rimuru — animated profile banner" width="100%">
-
-### Building useful things, one idea at a time.
-
-<a href="./rimuru-dino.html">🎮 Play Rimuru Dino Run</a>
-
-</div>
-
----
-
-## 👋 Hey, I'm SEVEND7TWO
-
-I turn ideas into practical software. I work across desktop apps, web technologies, and systems built to solve real-world problems. I care about thoughtful interfaces, reliable functionality, and learning as I build.
-
-<table>
-<tr>
-<td valign="top" width="50%">
-
-### 🔭 Currently building
-
-- **KERYX-Worship** — desktop worship presentation app with live controls, song library, and LAN support.
-- **A.T.L.A.S** — earthquake and tsunami threat mapping for Palu Bay, with BMKG data, risk zones, and evacuation navigation.
-
-</td>
-<td valign="top" width="50%">
-
-### ⚡ What I enjoy
-
-- Application development
-- System design
-- Modern web technologies
-- Making useful ideas real
-
-</td>
-</tr>
-</table>
-
-> **Build with purpose. Improve every day.**
-
-## 🧰 My toolkit
-
-<p>
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=F7DF1E">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-111827?style=for-the-badge&logo=typescript&logoColor=3178C6">
-  <img alt="Vue" src="https://img.shields.io/badge/Vue-111827?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D">
-  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-111827?style=for-the-badge&logo=html5&logoColor=E34F26">
-  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-111827?style=for-the-badge&logo=css3&logoColor=1572B6">
-  <img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-111827?style=for-the-badge&logo=powershell&logoColor=5391FE">
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=sevend7two-corp&label=Profile%20views&color=0e75b6&style=flat" alt="sevend7two-corp" />
 </p>
 
-## 📊 GitHub, lately
+- 🔭 I’m currently working on **A.T.L.A.S & KERYX**
+- 🌱 I’m currently learning **Full-stack, Android & Desktop App Development**
+- 👯 I’m looking to collaborate on **Innovative software & open-source projects**
+- ⚡ Fun fact: **Just getting started, building everything from scratch!**
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sevend7two-corp&show_icons=true&theme=radical&hide_border=true&rank_icon=github" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sevend7two-corp&layout=compact&theme=radical&hide_border=true" alt="Most used languages">
-</div>
+### Languages and Tools:
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
+  <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
+  <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/>
+  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
+</p>
 
-<div align="center">
-
-### Thanks for stopping by ✨
-
-[Find me on GitHub](https://github.com/sevend7two-corp)
-
-</div>
+### GitHub Stats:
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=sevend7two-corp&show_icons=true&locale=en" alt="sevend7two-corp" />
+</p>
+<p>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sevend7two-corp&" alt="sevend7two-corp" />
+</p>
