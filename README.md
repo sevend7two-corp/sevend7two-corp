@@ -4,7 +4,14 @@
   </a>
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+<!-- Ganti src di bawah ini dengan link GIF anime Anda, atau upload file banner.gif ke repo sevend7two-corp -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sevend7two-corp/sevend7two-corp/main/banner.gif" width="100%" alt="Anime Banner" />
+</p>
+
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=sevend7two-corp&label=Profile%20views&color=0e75b6&style=flat" alt="sevend7two-corp" />
+</p>
 
 ### 👋 About Me
 
@@ -38,4 +45,8 @@
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=sevend7two-corp&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sevend7two-corp&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Most Used Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sevend7two-corp&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
