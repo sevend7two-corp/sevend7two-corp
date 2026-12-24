@@ -4,7 +4,7 @@
   </a>
 </div>
 
-<!-- Ganti src di bawah ini dengan link GIF anime Anda, atau upload file banner.gif ke repo sevend7two-corp -->
+<!-- Ganti src di bawah ini dengan link .gif langsung dari Tenor (Copy image address) atau file banner.gif di repo Anda -->
 <p align="center">
   <img src="https://raw.githubusercontent.com/sevend7two-corp/sevend7two-corp/main/banner.gif" width="100%" alt="Anime Banner" />
 </p>
@@ -47,7 +47,6 @@
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=sevend7two-corp&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sevend7two-corp&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Most Used Languages" />
 </p>
 
 <p align="center">
