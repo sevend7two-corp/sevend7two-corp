@@ -4,12 +4,10 @@
   </a>
 </div>
 
-<!-- Ganti src di bawah ini dengan link .gif langsung dari Tenor (Copy image address) atau file banner.gif di repo Anda -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sevend7two-corp/sevend7two-corp/main/banner.gif" width="100%" alt="Anime Banner" />
+  <img src="https://raw.githubusercontent.com/sevend7two-corp/sevend7two-corp/main/banner.jpg" width="100%" alt="Anime Banner" />
 </p>
 
-<!-- Animasi rainbow divider dari video -->
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
 <p align="left">
@@ -41,14 +39,4 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
   <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/>
   <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-</p>
-
-### 📊 My Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sevend7two-corp&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sevend7two-corp&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
