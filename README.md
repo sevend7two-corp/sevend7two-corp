@@ -5,7 +5,7 @@
 </div>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sevend7two-corp/sevend7two-corp/main/banner.jpg" width="100%" alt="Anime Banner" />
+  <img src="https://raw.githubusercontent.com/sevend7two-corp/sevend7two-corp/main/banner.gif" width="100%" alt="Anime Banner" />
 </p>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
