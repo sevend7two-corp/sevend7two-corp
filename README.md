@@ -9,6 +9,9 @@
   <img src="https://raw.githubusercontent.com/sevend7two-corp/sevend7two-corp/main/banner.gif" width="100%" alt="Anime Banner" />
 </p>
 
+<!-- Animasi rainbow divider dari video -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=sevend7two-corp&label=Profile%20views&color=0e75b6&style=flat" alt="sevend7two-corp" />
 </p>
