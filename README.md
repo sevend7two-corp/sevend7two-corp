@@ -18,10 +18,10 @@
 
 <img align="right" alt="Anime" width="280" src="https://raw.githubusercontent.com/sevend7two-corp/sevend7two-corp/main/banner.gif" />
 
-  🔭 I’m currently building **A.T.L.A.S** & **KERYX-Worship** at **sevend7two-corp**
-  🌱 I’m currently learning **Full-stack, Android & Desktop App Development**
-  👯 I’m looking to collaborate on **Innovative software & open-source projects**
-  ⚡ Fun fact: **Just getting started, building everything from scratch!**
+ - 🔭 I’m currently building **A.T.L.A.S** & **KERYX-Worship** at **sevend7two-corp**
+ - 🌱 I’m currently learning **Full-stack, Android & Desktop App Development**
+ - 👯 I’m looking to collaborate on **Innovative software & open-source projects**
+ - ⚡ Fun fact: **Just getting started, building everything from scratch!**
 
 <br clear="right"/>
 
